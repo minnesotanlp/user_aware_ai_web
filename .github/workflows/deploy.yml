@@ -22,7 +22,7 @@ jobs:
 
       - name: build
         env:
-           BASE_PATH: '/user_aware_ai'
+           BASE_PATH: '/user_aware_ai_web'
         run: npm run build
 
       - name: Upload Artifacts

@@ -10,7 +10,7 @@ const config = {
 			fallback: '404.html'
 		}),
 		paths: {
-			base: process.argv.includes('dev') ? '' : '/user_aware_ai',
+			base: process.argv.includes('dev') ? '' : '/user_aware_ai_web',
 			relative: false
 		}
 	}
