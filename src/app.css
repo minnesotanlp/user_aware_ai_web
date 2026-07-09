@@ -399,6 +399,78 @@ a.underline-animate {
 	}
 }
 
+.cta-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 24px;
+}
+
+.cta-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 8px;
+}
+
+.cta-card h4 {
+	margin-bottom: 0;
+}
+
+.cta-card p {
+	font-size: 16px;
+	margin: 0 0 8px;
+}
+
+.cta-btn {
+	display: inline-flex;
+}
+
+.faq-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	max-width: 1080px;
+}
+
+.faq-item {
+	border: 1px solid var(--border);
+	border-radius: 16px;
+	background: white;
+	overflow: hidden;
+}
+
+.faq-question {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	width: 100%;
+	padding: 18px 22px;
+	border: 0;
+	background: none;
+	text-align: left;
+	font-size: 17px;
+	font-weight: 600;
+	color: var(--title);
+}
+
+.faq-question:hover {
+	color: var(--primary);
+}
+
+.faq-icon {
+	flex-shrink: 0;
+	color: var(--primary);
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.faq-answer {
+	margin: 0;
+	padding: 0 22px 20px;
+	font-size: 16px;
+}
+
 @media (max-width: 800px) {
     .links {
         display: none;

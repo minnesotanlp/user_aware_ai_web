@@ -50,6 +50,7 @@
                 <a href="#data" class="underline-animate">Data</a>
                 <a href="#annotation" class="underline-animate">Annotation</a>
                 <a href="#recruitment" class="underline-animate">Recruitment</a>
+                <a href="{base}/participate" class="underline-animate">Participate</a>
                 <a href="#team" class="underline-animate">Team</a>
             </div>
 
