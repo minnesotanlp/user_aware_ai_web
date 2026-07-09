@@ -102,18 +102,6 @@
                     style="width: 1080px; height: auto"
                 />
             </div>
-            <h4>UWM Framework</h4>
-            <p>
-                The UWM consists of three primary components: Observer, Memory,
-                and Planner. Together, these modules maintain a structured
-                representation of user workflows and support personalized
-                assistant behavior.
-            </p>
-            <img
-                src={`${base}/roposed major modules.png`}
-                alt="roposed major modules"
-                style="width: 1080px; height: auto"
-            />
         </div>
     </section>
 
@@ -195,11 +183,10 @@
                     We are recruiting participants for data collection and
                     annotation studies!
                 </p>
-
                 <a
-                    href="mailto:dento019@umn.edu?subject=Apply%20to%20Participate"
+                    href="{base}/participate"
                 >
-                    <button class="primary-btn">Apply to Participate</button>
+                    <button class="primary-btn">Learn More!</button>
                 </a>
             </div>
         </div>

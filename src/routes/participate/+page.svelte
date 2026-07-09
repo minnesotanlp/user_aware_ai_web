@@ -58,10 +58,15 @@
             <a href={base || "/"} class="logo">USER-AWARE AI</a>
 
             <div class="links">
-                <a href="{base}/#overview" class="underline-animate">Overview</a>
+                <a href="{base}/#overview" class="underline-animate">Overview</a
+                >
                 <a href="{base}/#data" class="underline-animate">Data</a>
-                <a href="{base}/#annotation" class="underline-animate">Annotation</a>
-                <a href="{base}/participate" class="underline-animate">Participate</a>
+                <a href="{base}/#annotation" class="underline-animate"
+                    >Annotation</a
+                >
+                <a href="{base}/participate" class="underline-animate"
+                    >Participate</a
+                >
                 <a href="{base}/#team" class="underline-animate">Team</a>
             </div>
 
@@ -78,9 +83,9 @@
         <div class="section-inner">
             <h1>Participate</h1>
             <p>
-                Help us evaluate how well AI models understand real
-                laboratory activity. If your lab is running physical
-                experiments, we'd love to work with you.
+                Help us evaluate how well AI models understand real laboratory
+                activity. If your lab is running physical experiments, we'd love
+                to work with you.
             </p>
 
             <img
@@ -99,8 +104,8 @@
                 <div class="side-card cta-card">
                     <h4>1. Book an Interview</h4>
                     <p>
-                        Schedule a 30-minute orientation call to learn how
-                        the study works and plan your recording sessions.
+                        Schedule a 30-minute orientation call to learn how the
+                        study works and plan your recording sessions.
                     </p>
                     <a
                         href="https://calendar.app.google/DLCe9UhK2M2KVUnV9"
@@ -114,15 +119,17 @@
                 <div class="side-card cta-card">
                     <h4>2. Sign Up</h4>
                     <p>
-                        Fill out our short form to tell us about your lab
-                        and research so we can get you started.
+                        Fill out our short form to tell us about your lab and
+                        research so we can get you started.
                     </p>
                     <a
                         href="https://forms.gle/d2waiu7vxqHgd55d6"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <button class="secondary-btn cta-btn">Fill Out the Form</button>
+                        <button class="secondary-btn cta-btn"
+                            >Fill Out the Form</button
+                        >
                     </a>
                 </div>
             </div>
@@ -142,11 +149,17 @@
                             aria-expanded={openIndex === i}
                         >
                             <span>{item.q}</span>
-                            <span class="faq-icon">{openIndex === i ? "−" : "+"}</span>
+                            <span class="faq-icon"
+                                >{openIndex === i ? "−" : "+"}</span
+                            >
                         </button>
-                        {#if openIndex === i}
+
+                        <div
+                            class="faq-answer-wrapper"
+                            class:open={openIndex === i}
+                        >
                             <p class="faq-answer">{item.a}</p>
-                        {/if}
+                        </div>
                     </div>
                 {/each}
             </div>
