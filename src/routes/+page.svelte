@@ -50,6 +50,7 @@
                 <a href="#data" class="underline-animate">Data</a>
                 <a href="#annotation" class="underline-animate">Annotation</a>
                 <a href="#recruitment" class="underline-animate">Recruitment</a>
+                <a href="{base}/participate" class="underline-animate">Participate</a>
                 <a href="#team" class="underline-animate">Team</a>
             </div>
 
@@ -101,18 +102,6 @@
                     style="width: 1080px; height: auto"
                 />
             </div>
-            <h4>UWM Framework</h4>
-            <p>
-                The UWM consists of three primary components: Observer, Memory,
-                and Planner. Together, these modules maintain a structured
-                representation of user workflows and support personalized
-                assistant behavior.
-            </p>
-            <img
-                src={`${base}/roposed major modules.png`}
-                alt="roposed major modules"
-                style="width: 1080px; height: auto"
-            />
         </div>
     </section>
 
@@ -194,11 +183,10 @@
                     We are recruiting participants for data collection and
                     annotation studies!
                 </p>
-
                 <a
-                    href="mailto:dento019@umn.edu?subject=Apply%20to%20Participate"
+                    href="{base}/participate"
                 >
-                    <button class="primary-btn">Apply to Participate</button>
+                    <button class="primary-btn">Learn More!</button>
                 </a>
             </div>
         </div>
