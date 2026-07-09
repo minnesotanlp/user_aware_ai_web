@@ -16,6 +16,13 @@
     --sky: #3e6b6e;
     --ochre: #b0791f;
 
+    /* annotation hierarchy colors (action lightest → goal deepest) */
+    --c-action: #9aa77f;
+    --c-action-tx: #26301a;
+    --c-subtask: #6e7150;
+    --c-goal: #3e6b6e;
+    --c-cog: #b0791f;
+
     --serif: "Spectral", Georgia, serif;
     --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 
@@ -292,30 +299,6 @@ section h4 {
     font-weight: 600;
 }
 
-/* recruiting banner */
-.banner {
-    background: var(--espresso);
-    color: var(--cream);
-    border-radius: 14px;
-    margin: 20px 0 0;
-    padding: 15px 24px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 5px 14px;
-    font-size: 17px;
-}
-
-.banner strong {
-    color: #fff;
-    font-weight: 600;
-}
-
-.banner .depts {
-    color: #d9cdb9;
-    font-style: italic;
-}
-
 /* ---------- Cards / generic ---------- */
 .side-card {
     background: var(--card);
@@ -335,59 +318,6 @@ section h4 {
     border: 1px solid var(--line);
     border-radius: 20px;
     padding: 24px 28px;
-}
-
-/* ---------- Data / domain cards ---------- */
-.data-layout {
-    display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 48px;
-    align-items: start;
-}
-
-.domain-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-}
-
-.domain-card {
-    padding: 26px;
-    border: 1px solid var(--line);
-    border-top: 3px solid var(--accent, var(--clay));
-    border-radius: 16px;
-    background: var(--cream);
-    transition: all 0.2s ease;
-}
-
-.domain-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 20px rgba(43, 32, 24, 0.04), 0 20px 40px rgba(188, 86, 48, 0.08);
-}
-
-.domain-card span {
-    display: inline-block;
-    margin-bottom: 12px;
-    font-family: var(--sans);
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent, var(--clay));
-}
-
-.domain-card h4 {
-    margin: 0;
-    font-size: 26px;
-    line-height: 1.2;
-    color: var(--espresso);
-}
-
-.domain-card p {
-    margin: 12px 0 0;
-    font-size: 15px;
-    line-height: 1.65;
-    color: var(--mute);
 }
 
 /* ---------- Annotation figures ---------- */
@@ -437,11 +367,9 @@ section h4 {
     padding: 3px 10px;
 }
 
-.anno-grid {
-    display: grid;
-    grid-template-columns: 1.15fr 1fr;
-    gap: 22px;
-    align-items: start;
+.anno-video-wrap {
+    max-width: 560px;
+    margin: 0 auto 20px;
 }
 
 .anno-stage {
@@ -462,7 +390,6 @@ section h4 {
     display: block;
 }
 
-/* action chip pinned over the video */
 .anno-overlay {
     position: absolute;
     inset: 0;
@@ -490,9 +417,9 @@ section h4 {
     align-self: flex-start;
     max-width: 92%;
     color: #fff;
-    background: linear-gradient(180deg, rgba(188, 86, 48, 0.92), rgba(156, 68, 35, 0.95));
+    background: linear-gradient(180deg, rgba(154, 167, 127, 0.95), rgba(110, 113, 80, 0.96));
     border-radius: 10px;
-    padding: 9px 13px;
+    padding: 8px 12px;
     box-shadow: 0 6px 18px rgba(43, 32, 24, 0.35);
     animation: chip-in 0.35s ease;
 }
@@ -504,7 +431,7 @@ section h4 {
     font-weight: 700;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    opacity: 0.9;
+    opacity: 0.92;
     margin-bottom: 2px;
 }
 
@@ -525,158 +452,266 @@ section h4 {
     }
 }
 
-/* segment timeline under the video */
-.anno-timeline {
-    display: flex;
-    gap: 6px;
-    margin-top: 12px;
-}
-
-.anno-seg {
-    flex: 1;
-    border: 1px solid var(--line);
-    background: var(--cream);
-    border-radius: 8px;
-    padding: 7px 6px 8px;
-    text-align: left;
-    transition: all 0.18s ease;
-}
-
-.anno-seg .seg-n {
-    display: block;
+/* ---------- Streaming hierarchical timeline ---------- */
+.htl-head {
     font-family: var(--sans);
-    font-size: 9.5px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--mute);
-}
-
-.anno-seg .seg-t {
-    display: block;
-    font-size: 12px;
-    line-height: 1.25;
-    color: var(--brown);
-    margin-top: 2px;
-}
-
-.anno-seg:hover {
-    border-color: var(--clay);
-}
-
-.anno-seg.active {
-    border-color: var(--clay);
-    background: #fff;
-    box-shadow: inset 0 2px 0 var(--clay);
-}
-
-.anno-seg.active .seg-n {
-    color: var(--clay);
-}
-
-/* the causal ladder */
-.anno-ladder {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-}
-
-.anno-ladder-head {
-    font-family: var(--sans);
-    font-size: 12px;
+    font-size: 12.5px;
     font-weight: 600;
     color: var(--mute);
-    margin-bottom: 12px;
+    margin: 0 0 10px;
 }
 
-.anno-node {
-    position: relative;
+.htimeline {
     border: 1px solid var(--line);
-    border-left: 4px solid var(--accent);
-    border-radius: 12px;
+    border-radius: 14px;
     background: var(--cream);
-    padding: 12px 15px;
-    transition: all 0.22s ease;
+    overflow: hidden;
 }
 
-.anno-node.dim {
-    opacity: 0.62;
+.htl-body {
+    display: flex;
+    align-items: stretch;
 }
 
-.anno-node.on {
-    background: #fff;
-    box-shadow: 0 6px 18px rgba(43, 32, 24, 0.08);
-    border-color: var(--accent);
+.htl-labels {
+    flex: none;
+    width: 132px;
+    border-right: 1px solid var(--line);
+    background: var(--card);
 }
 
-.anno-node .node-top {
+.htl-lbl {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-}
-
-.anno-node .node-label {
+    gap: 8px;
+    padding: 0 12px;
+    border-bottom: 1px solid var(--line);
     font-family: var(--sans);
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
-    color: var(--accent);
+    color: var(--brown);
 }
 
-.anno-node .node-tag {
+.htl-lbl:last-child {
+    border-bottom: none;
+}
+
+.htl-lbl .ic {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    color: var(--mute);
+}
+
+.htl-lbl .ic svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+}
+
+/* row heights (shared by labels + tracks) */
+.h-frames {
+    height: 54px;
+}
+.h-action {
+    height: 48px;
+}
+.h-subtask {
+    height: 40px;
+}
+.h-goal {
+    height: 40px;
+}
+.h-cog {
+    height: 44px;
+}
+
+.htl-scroll {
+    flex: 1;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+}
+
+.htl-inner {
+    position: relative;
+}
+
+.htl-track {
+    position: relative;
+    border-bottom: 1px solid var(--line);
+    width: 100%;
+}
+
+.htl-track:last-of-type {
+    border-bottom: none;
+}
+
+/* filmstrip */
+.htl-frames {
+    display: flex;
+    background: #1a1310;
+}
+
+.htl-frames img {
+    flex: 1 1 0;
+    width: 0;
+    height: 54px;
+    object-fit: cover;
+    border-right: 2px solid #1a1310;
+    display: block;
+}
+
+/* annotation blocks */
+.htl-block {
+    position: absolute;
+    top: 5px;
+    bottom: 5px;
+    border-radius: 7px;
+    padding: 5px 8px;
+    overflow: hidden;
     font-family: var(--sans);
-    font-size: 10px;
+    font-size: 11px;
+    line-height: 1.2;
     font-weight: 600;
-    letter-spacing: 0.04em;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    opacity: 0.4;
+    transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.htl-block span {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.htl-block.on {
+    opacity: 1;
+    box-shadow: 0 4px 12px rgba(43, 32, 24, 0.22);
+    z-index: 2;
+}
+
+.htl-block.action {
+    background: var(--c-action);
+    color: var(--c-action-tx);
+}
+.htl-block.subtask {
+    background: var(--c-subtask);
+    color: #fff;
+}
+.htl-block.goal {
+    background: var(--c-goal);
+    color: #fff;
+}
+.htl-block.cog {
+    background: var(--c-cog);
+    color: #fff;
+}
+
+/* playhead */
+.htl-playhead {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--clay);
+    box-shadow: 0 0 0 1px rgba(252, 247, 238, 0.6);
+    z-index: 5;
+    pointer-events: none;
+}
+
+.htl-playhead::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: -4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--clay);
+    box-shadow: 0 0 0 2px var(--cream);
+}
+
+/* causal readout under the timeline */
+.anno-readout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.rd-node {
+    flex: 1 1 190px;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--c);
+    border-radius: 11px;
+    background: var(--card);
+    padding: 9px 13px;
+}
+
+.rd-node .rd-k {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-family: var(--sans);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
+    color: var(--c);
+}
+
+.rd-node .rd-tag {
+    font-family: var(--sans);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
     color: var(--mute);
     border: 1px solid var(--line);
     border-radius: 999px;
-    padding: 2px 8px;
-    background: var(--cream);
+    padding: 1px 7px;
+    text-transform: uppercase;
 }
 
-.anno-node .node-text {
+.rd-node .rd-v {
     margin: 5px 0 0;
-    font-size: 15px;
-    line-height: 1.4;
+    font-size: 14px;
+    line-height: 1.35;
     color: var(--espresso);
     max-width: none;
 }
 
-/* causal connector between nodes */
-.anno-edge {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 3px 0 3px 18px;
-    color: var(--mute);
-    min-height: 26px;
-}
-
-.anno-edge .arrow {
+.rd-arrow {
+    align-self: center;
     color: var(--brown);
-    font-size: 15px;
-    line-height: 1;
-}
-
-.anno-edge .rel {
     font-family: var(--sans);
-    font-size: 11.5px;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.05;
+    padding: 0 1px;
+}
+
+.rd-arrow .rel {
+    font-size: 9px;
     font-weight: 600;
-    letter-spacing: 0.03em;
-    color: var(--brown);
-}
-
-.anno-edge .rel em {
+    letter-spacing: 0.02em;
     color: var(--mute);
-    font-weight: 400;
-    font-style: italic;
+    max-width: 66px;
+    text-align: center;
 }
 
-/* legend of the five annotation types */
+/* legend */
 .anno-legend {
     display: flex;
     flex-wrap: wrap;
@@ -885,7 +920,7 @@ section h4 {
     display: inline-flex;
 }
 
-/* ---------- Team ---------- */
+/* ---------- Team (borderless) ---------- */
 .team-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(164px, 1fr));
@@ -898,22 +933,17 @@ section h4 {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    padding: 20px 16px 18px;
-    border: 1px solid var(--line);
-    border-top: 3px solid var(--accent, var(--clay));
-    border-radius: 16px;
-    background: var(--card);
-    transition: all 0.2s ease;
+    padding: 12px 10px;
+    transition: transform 0.2s ease;
 }
 
 .member-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 22px rgba(43, 32, 24, 0.06);
 }
 
 .member-avatar {
-    width: 84px;
-    height: 84px;
+    width: 92px;
+    height: 92px;
     border-radius: 50%;
     object-fit: cover;
     object-position: top;
@@ -950,6 +980,7 @@ section h4 {
     font-style: italic;
     color: var(--mute);
     line-height: 1.4;
+    max-width: 22ch;
 }
 
 .member-links {
@@ -969,7 +1000,7 @@ section h4 {
     color: var(--accent, var(--clay));
     border-radius: 8px;
     padding: 4px 11px;
-    background: var(--card);
+    background: transparent;
     transition: 0.18s ease;
 }
 
@@ -1080,13 +1111,6 @@ a.underline-animate {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
-    .anno-grid {
-        grid-template-columns: 1fr;
-    }
-    .data-layout {
-        grid-template-columns: 1fr;
-        gap: 28px;
-    }
     .recruit-cols {
         grid-template-columns: 1fr;
     }
@@ -1106,13 +1130,22 @@ a.underline-animate {
     .recruit-step:last-child {
         border-bottom: none;
     }
-    .anno-timeline {
-        flex-wrap: wrap;
+    .htl-labels {
+        width: 92px;
     }
-    .anno-seg {
-        flex: 1 1 40%;
+    .htl-lbl {
+        font-size: 9.5px;
+        padding: 0 8px;
     }
     .hero-panel {
         padding: 28px 22px;
+    }
+    .rd-arrow {
+        flex-direction: row;
+        width: 100%;
+        justify-content: center;
+    }
+    .rd-node {
+        flex-basis: 100%;
     }
 }
