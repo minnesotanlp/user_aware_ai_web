@@ -53,7 +53,12 @@
                 <a href="#team" class="underline-animate">Team</a>
             </div>
 
-            <button class="ghost-btn">Contact Us</button>
+            <a
+                class="ghost-btn"
+                href="mailto:dento019@umn.edu?subject=Contact%20Us"
+            >
+                Contact Us
+            </a>
         </nav>
     </header>
 
@@ -190,7 +195,11 @@
                     annotation studies!
                 </p>
 
-                <button class="primary-btn">Apply to Participate</button>
+                <a
+                    href="mailto:dento019@umn.edu?subject=Apply%20to%20Participate"
+                >
+                    <button class="primary-btn">Apply to Participate</button>
+                </a>
             </div>
         </div>
     </section>
