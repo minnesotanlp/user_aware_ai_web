@@ -148,11 +148,11 @@
     const faqs = [
         {
             q: "Why is this project happening?",
-            a: "AI assistance in the lab is an exciting research direction, but a first step is knowing how well today's vision-language models actually understand lab activity. We use videos of real, hands-on laboratory work to evaluate whether models grasp the scientific purpose and intent behind each action — not just what is on screen. Because we want that evaluation grounded in real research, we are actively seeking collaborators in the sciences at the University of Minnesota.",
+            a: "AI assistance in the lab is an exciting research direction, but a first step is knowing how well today's vision-language models actually understand lab activity. We use videos of real, hands-on laboratory work to evaluate whether models grasp the scientific purpose and intent behind each action — not just what the camera sees. Because we want that evaluation grounded in real research, we are actively seeking collaborators in the sciences at the University of Minnesota.",
         },
         {
             q: "What does becoming a co-author involve?",
-            a: "If you're interested in co-authoring a publication on this project, we would ask you to help develop and verify the multiple-choice questions used to test vision-language models on scientific understanding. (Co-authors will also need an OpenReview account before submission.) Co-authors with scientific expertise are very much needed to ensure the accuracy and validity of the evaluation, so we encourage you to co-author if you're interested!",
+            a: "If you're interested in co-authoring a publication on this project, we would ask you to help develop and verify the multiple-choice questions used to test vision-language models on scientific understanding. (Co-authors will also need an OpenReview account before submission.) Co-authors with scientific expertise are needed to ensure the accuracy and validity of the evaluation.",
         },
         {
             q: "What data will you collect?",
@@ -242,7 +242,7 @@
                 </p>
                 <div class="hero-meta">
                     <span><b>How we test it:</b> from video of real lab work, can a model recover the
-                        action on screen, the subtask it belongs to, the goal it serves, and the
+                        action being performed, the subtask it belongs to, the goal it serves, and the
                         intent behind it?</span>
                     <span><b>Participate:</b> two ~30-minute interviews with a student researcher plus
                         1&ndash;2 hours of recorded lab activity, thinking aloud ($150). Co-authors
@@ -472,7 +472,7 @@
                         <div class="rb-head">Researchers working in labs participate by:</div>
                         <div class="recruit-steps">
                             <div class="recruit-step">
-                                <div class="rs-n">1 · 30 min</div>
+                                <div class="rs-n">Step 1 · 30 min</div>
                                 <div class="rs-t">Interview</div>
                                 <p class="rs-d">Orientation, instructions, and scheduling.</p>
                                 <div class="rs-ic">
@@ -483,7 +483,7 @@
                                 </div>
                             </div>
                             <div class="recruit-step">
-                                <div class="rs-n">2 · 1–2 hr</div>
+                                <div class="rs-n">Step 2 · 1–2 hr</div>
                                 <div class="rs-t">Recording</div>
                                 <p class="rs-d">Record 1–2 hours of lab activity, thinking aloud.</p>
                                 <div class="rs-ic">
@@ -494,7 +494,7 @@
                                 </div>
                             </div>
                             <div class="recruit-step">
-                                <div class="rs-n">3 · 30 min</div>
+                                <div class="rs-n">Step 3 · 30 min</div>
                                 <div class="rs-t">Reflection</div>
                                 <p class="rs-d">Interview about actions, intentions, and goals.</p>
                                 <div class="rs-ic">
